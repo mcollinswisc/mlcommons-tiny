@@ -290,10 +290,7 @@ If the I2S transfer appears not to be working, here are a few things to try.
 
 ### Baud Rate for Interface board:
 Located in file /application/user/core/usart.c
-   
-<<<<<<< HEAD
-=======
+
 ### A device with vid:pid XX:YY failed to provide a serial number.
 In some cases, multiple devices may have the same VID and PID.  For example, on an MCU development board, the VID/PID may be linked to the vendors debugger/programmer (e.g. ST-Link) rather than to the development board specifically.  To avoid 
 Workaround:  Use a USB-serial converter so that the offending device presents with a different VID:PID.
->>>>>>> streaming_ww_dev
